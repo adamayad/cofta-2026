@@ -28,7 +28,8 @@ window.addEventListener('load', async () => {
   // Boot is a condition, not a duration. A fixture row means the snapshot
   // landed and app.js is running; under a throttled timer the old fixed
   // 2.5s sleep cost nearer fifty seconds and still promised nothing.
-  await untilOr(() => document.querySelector('.fx'), 'app boot (a fixture row)', 30000);
+  await untilOr(() => document.querySelector('.fx, .ccard'),
+    'app boot (a fixture row in season, a History card off season)', 30000);
 
   const R = (p) => fetch('https://faodniafqglgzmdosgfq.supabase.co/rest/v1/' + p, {
     headers: { apikey: 'sb_publishable_9P1vft0yq7PuQ1RvaALB7g_bUJE1nbF',

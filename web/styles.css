@@ -66,6 +66,9 @@ img{display:block}
   text-transform:uppercase;color:var(--dim);padding:13px 0 11px;border-bottom:2px solid transparent;
   margin-bottom:-1px;transition:color .18s}
 .nav button.on{color:var(--fg);border-bottom-color:var(--acc)}
+/* Off season (IN_SEASON in app.js) the tab bar and the Live pip carry [hidden].
+   Both set their own display above, which beats the UA rule, so say it here. */
+.nav[hidden],.pip[hidden]{display:none}
 
 .sect{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--dim);
   padding:26px 0 10px;display:flex;align-items:center;gap:11px}

@@ -83,7 +83,8 @@ window.addEventListener('load', async () => {
   kill.textContent = '*,*::before,*::after{transition:none!important;animation:none!important}';
   document.head.appendChild(kill);
   // Boot is a condition, not a duration - see until.js.
-  await untilOr(() => document.querySelector('.fx'), 'app boot (a fixture row)', 30000);
+  await untilOr(() => document.querySelector('.fx, .ccard'),
+    'app boot (a fixture row in season, a History card off season)', 30000);
 
   /* ── the crest follows the edition's category ── */
   await openEdition('ark-cup-2026');

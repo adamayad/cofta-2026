@@ -5,10 +5,10 @@
  * from timestamps, so it ticks smoothly at 60fps between polls and never
  * lags. Admins get the same views plus the write controls.
  */
-import { CREST } from './crests.js?b=cofta-v100';
-import * as api from './api.js?b=cofta-v100';
-import * as M from './model.js?b=cofta-v100';
-import { WriteQueue } from './queue.js?b=cofta-v100';
+import { CREST } from './crests.js?b=cofta-v101';
+import * as api from './api.js?b=cofta-v101';
+import * as M from './model.js?b=cofta-v101';
+import { WriteQueue } from './queue.js?b=cofta-v101';
 
 /** This build, read off our own module URL so it can never disagree with it. */
 const BUILD = new URL(import.meta.url).searchParams.get('b') ?? 'dev';
@@ -18,6 +18,25 @@ const esc = (s) => String(s ?? '').replace(/[&<>"]/g,
   c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
 const POLL_MS = 5000;
+
+/**
+ * IN SEASON, OR BETWEEN TOURNAMENTS. Organiser instruction, 14 September 2026,
+ * the day after COFTA 2026 finished: "it shouldn't be live anymore, the home
+ * screen should become the history screen".
+ *
+ * Off season the app opens on History, and the live chrome goes: no tab bar,
+ * no Live pip, no dates in the masthead, no offer to turn on goal alerts, and
+ * a club opens its History cabinet rather than an empty squad page. Nothing is
+ * deleted — every live view still exists and still renders if reached, and
+ * the drills reach them — so the next tournament is this one line flipped
+ * back to `true`, once its fixtures and squads are loaded.
+ *
+ * A constant rather than a database flag on purpose: the live views are
+ * rebuilt around each tournament anyway (dates, masthead, competition), so
+ * turning the season on is always a deploy, and a flag nobody can flip
+ * without one is a flag that only adds a way for the two to disagree.
+ */
+const IN_SEASON = false;
 
 /* ── appearance ──────────────────────────────────────────── */
 const THEMES = [
@@ -57,7 +76,8 @@ const state = {
   installEarned: false,// opening a match is engagement enough on its own
   push: null,          // { supported, permission, subscribed, endpoint } - read from the browser
   picker: null,        // { type, side } while an organiser chooses a player
-  view: 'fixtures', day: 1, dayPinned: false, matchId: null, from: 'fixtures',
+  view: IN_SEASON ? 'fixtures' : 'history',
+  day: 1, dayPinned: false, matchId: null, from: 'fixtures',
   sq: { team: null, player: null },
   award: null,         // which leaderboard is open, while view === 'award'
   hist: [],            // pages to come back to, newest last
@@ -1135,9 +1155,10 @@ function viewSquads() {
         <span class="pstat tnum">${bits.join(' \u00b7 ')}</span></button>`;
     }).join('');
     // A club that competed before gets its cabinet as a second tab here
-    // rather than a second page about the same club. Kidane Mihret has no
-    // tab at all: nothing in the archive crosswalks to them, and an empty
-    // History tab would imply a record that does not exist.
+    // rather than a second page about the same club. A club with no archive
+    // row gets no tab at all, because an empty History tab would imply a
+    // record that does not exist. (Kidane Mihret were that case until COFTA
+    // 2026 gave them a row in 0056.)
     loadArchive();
     const mine = archiveTeamForLive(t.id);
     const tabs = mine ? `<div class="ctabs" role="tablist">
@@ -2600,7 +2621,9 @@ const archiveTeamForLive = (liveId) =>
 
 /** Where a tap on an archive club should land. */
 function cabinetRoute(t) {
-  return (t?.live_team_id && !t.parent_club)
+  // Off season the live club page is an empty squad under a record that
+  // lives one tab over, so every club opens its standalone cabinet instead.
+  return (IN_SEASON && t?.live_team_id && !t.parent_club)
     ? { view: 'squads', team: t.live_team_id }
     : { view: 'archteam', team: t?.id ?? null };
 }
@@ -2821,6 +2844,15 @@ function mastheadTitle() {
   return null;
 }
 
+/** The off-season masthead line: the years the archive spans, read from the
+ *  data rather than written in, so the next edition extends it by itself. */
+function archiveSpan() {
+  const years = (state.archive?.editions || []).map(e => e.year).filter(Number.isFinite);
+  return years.length
+    ? `Every tournament, ${Math.min(...years)}–${Math.max(...years)}`
+    : 'Every tournament';
+}
+
 /** Which competition the masthead is standing for — the edition's own, the
  *  competition being browsed, or the live weekend's. */
 function mastheadComp() {
@@ -2873,14 +2905,24 @@ function render() {
   // page, which is not a caught error — it is an infinite "Loading…".
   const arch = mastheadTitle();
   const hdTitle = $('hd-title'), hdWhen = $('hd-when');
-  if (hdTitle) hdTitle.textContent = arch ?? 'COFTA 2026';
+  if (hdTitle) hdTitle.textContent = arch ?? (IN_SEASON ? 'COFTA 2026' : 'COFTA');
   if (hdWhen) {
-    hdWhen.innerHTML = arch
+    // Off season there is no live tournament to go back to, so an archive page
+    // carries nothing here (its own back button walks the trail) and the home
+    // page says what the site now is.
+    hdWhen.innerHTML = !IN_SEASON
+      ? (arch ? '' : esc(archiveSpan()))
+      : arch
       ? `<button class="tolive" data-live="1"
            aria-label="Back to COFTA 2026, the live tournament"
          ><span aria-hidden="true">&larr;</span> COFTA 2026</button>`
       : '12&ndash;13 September';
   }
+  // Off season: no tab bar and no Live pip. Guarded like the rest of the
+  // chrome, because the drills ship cut-down headers.
+  const navEl = document.querySelector('.nav');
+  if (navEl) navEl.hidden = !IN_SEASON;
+  $('pip').hidden = !IN_SEASON;
 
   // The diocese follows the competition: CONAFA is played in the Midlands, so
   // its pages carry that crest and that bishop rather than London's. Every
@@ -3577,7 +3619,7 @@ document.addEventListener('click', async (ev) => {
       state.admin = seen.admin; state.role = seen.role;
       state.roleVerified = true;
       if (!state.admin) { $('autherr').textContent = 'Signed in, but this account is not an organiser.'; }
-      state.view = state.admin ? 'fixtures' : 'admin';
+      state.view = state.admin && IN_SEASON ? 'fixtures' : 'admin';
       await poll();
     } catch (e) { $('autherr').textContent = e.message; }
     return;
@@ -3812,6 +3854,7 @@ function notifyDismissedRecently() {
 }
 
 function canOfferNotify() {
+  if (!IN_SEASON) return false;                // no matches, nothing to alert
   if (!installed()) return false;              // iOS cannot deliver to a tab
   if (!state.push?.supported) return false;
   if (state.push.subscribed) return false;

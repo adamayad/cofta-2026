@@ -69,7 +69,8 @@ const results = [];
 const check = (name, cond, detail) => results.push({ name, ok: !!cond, detail });
 
 window.addEventListener('load', async () => {
-  await untilOr(() => document.querySelector('.fx'), 'app boot (a fixture row)', 30000);
+  await untilOr(() => document.querySelector('.fx, .ccard'),
+    'app boot (a fixture row in season, a History card off season)', 30000);
 
   // Nothing on the first painted page, on any platform.
   check('no offer on the first page', !document.getElementById('installbar'));

@@ -49,7 +49,7 @@ the bare domain).
   asset, and bump `VERSION` in the next commit.
 - Commit messages say what changed **and why**, one concern per commit.
 - Migrations live in `supabase/migrations/`, numbered, one concern each,
-  currently `0001` … `0057`. Apply to the live DB via the Supabase dashboard
+  currently `0001` … `0058`. Apply to the live DB via the Supabase dashboard
   SQL editor or the MCP connector. Note the connector records its own
   timestamped version strings (`20260817081714`), so a file numbered `0018`
   never "claims" 0018 in `supabase_migrations.schema_migrations`.
@@ -523,6 +523,24 @@ The fifth tab is **Stats** (the view id and `state.award` are still spelled
   references `players`; that match was reset with it. Clubs, crests, colours,
   labels, the timetable and push subscriptions are untouched. Re-seeding for
   the next tournament starts from here.
+- **THE APP IS OFF SEASON: `IN_SEASON = false` in `app.js`.** Organiser
+  instruction, 14 September: "it shouldn't be live anymore, the home screen
+  should become the history screen". It opens on History; the tab bar and the
+  Live pip are `hidden` (`styles.css` has the `[hidden]` rule, because both set
+  their own `display`); the masthead reads "COFTA / Every tournament,
+  2005–2026", the span computed from the archive; archive pages lose the
+  "← COFTA 2026" button; the goal-alerts offer never shows; every club in
+  History opens its standalone cabinet, not the empty live squad page; an
+  organiser signing in lands on the Organiser page. `index.html` ships the
+  off-season chrome statically so there is no flash of tabs before boot.
+  **Nothing live was removed** — every view still renders if reached, and the
+  drills still reach them by clicking hidden nav buttons. **Turning the next
+  tournament on is: load its fixtures and squads, flip the constant, put the
+  static title/meta/nav in `index.html` back, deploy.**
+  Drill consequences: the four History drills now boot on `.fx, .ccard`;
+  `install_drill`'s `notify` mode and `assist_drill` only mean anything in
+  season (the first because the offer is off by design, the second because
+  the live tables hold no goals).
 
 - **THE REAL DRAW IS IN.** `0042` replaced the rehearsal fixture list with the
   confirmed timetable: seven clubs, twelve group matches on Saturday, three
@@ -1106,6 +1124,14 @@ from sixteen tourneyhub.co.uk screenshots. What is non-obvious about it:
   Rotherham at COFTA 2026. That he answered yes does not loosen the rule; it is
   why the rule asks. Steven Chotuis is a different Brighton player from Seb, in
   the same edition.
+- **Assists are known for one club only** (`0058`): Adam supplied Pope
+  Kyrillos's five; tourneyhub shows none. They sit on the goal rows with a
+  `note` saying where they came from, and **there is deliberately no assists
+  board** — five assists from one club of seven would read as the edition's
+  leaderboard. They count on that club's Players list. "Patrick Koutlakis" is
+  spelt with a K as given: the archive already holds George Coutlakis and Oti
+  Koutlakis at the same club, so the family's two spellings are not a typo to
+  tidy.
 
 - **Two COFTA years have no tournament at all: 2013 and 2020**, and **CONAFA
   did not run for five years, 2018 to 2022.** There is no edition row for any
