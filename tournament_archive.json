@@ -2566,7 +2566,7 @@
             { "type": "goal", "team": "Kidane Mihret, Willesden", "player": "Yoel Samuel" },
             { "type": "goal", "team": "Kidane Mihret, Willesden", "player": "Nathaniel Ghebru" },
             { "type": "goal", "team": "Kidane Mihret, Willesden", "player": "Lueol Workneh" },
-            { "type": "goal", "team": "Pope Kyrillos, Hounslow", "player": "Natina'el Genene" }
+            { "type": "goal", "team": "Pope Kyrillos, Hounslow", "player": "Natina'el Genene", "assist": "George Coutlakis", "assist_source": "organiser" }
           ],
           "award": { "type": "MOTM", "player": "Estifanous Woldemariam", "team": "Kidane Mihret, Willesden" }
         },
@@ -2588,7 +2588,7 @@
           "events": [
             { "type": "goal", "team": "St George, Stevenage", "player": "Julian Navanathan" },
             { "type": "goal", "team": "St George, Stevenage", "player": null, "flag": "scorer_not_displayed" },
-            { "type": "goal", "team": "Pope Kyrillos, Hounslow", "player": "George Coutlakis" }
+            { "type": "goal", "team": "Pope Kyrillos, Hounslow", "player": "George Coutlakis", "assist": "Nahum Bekele", "assist_source": "organiser" }
           ],
           "award": { "type": "MOTM", "player": "Julian Navanathan", "team": "St George, Stevenage" },
           "gap_note": "St George scored twice but the source names one scorer. The second goal is stored without a player."
@@ -2602,9 +2602,9 @@
             { "type": "goal", "team": "Archangel Michael, Golders Green", "player": "Daniel Samaan" },
             { "type": "goal", "team": "Archangel Michael, Golders Green", "player": "Daniel Samaan" },
             { "type": "goal", "team": "Archangel Michael, Golders Green", "player": "Andrew Elnazir" },
-            { "type": "goal", "team": "Pope Kyrillos, Hounslow", "player": "Pavly Makar" },
-            { "type": "goal", "team": "Pope Kyrillos, Hounslow", "player": "Youssif Zaki" },
-            { "type": "goal", "team": "Pope Kyrillos, Hounslow", "player": "Alex Hebeish" }
+            { "type": "goal", "team": "Pope Kyrillos, Hounslow", "player": "Pavly Makar", "assist": "Patrick Koutlakis", "assist_source": "organiser" },
+            { "type": "goal", "team": "Pope Kyrillos, Hounslow", "player": "Youssif Zaki", "assist": "Bishoy Salib", "assist_source": "organiser" },
+            { "type": "goal", "team": "Pope Kyrillos, Hounslow", "player": "Alex Hebeish", "assist": "Youssif Zaki", "assist_source": "organiser" }
           ],
           "award": { "type": "MOTM", "player": "Jack Brennan", "team": "Archangel Michael, Golders Green" }
         },
@@ -2779,7 +2779,7 @@
       "known_gaps": [
         "No minutes are displayed for any event.",
         "No venue or pitch is displayed.",
-        "No assists are displayed.",
+        "The source displays no assists. Pope Kyrillos's five were supplied by the organiser; no other club's assists are known.",
         "St George 2-1 Pope Kyrillos: one of St George's goals has no scorer displayed.",
         "St Shenouda 0-3 St Anthony was a forfeit, so its three goals have no scorers by design.",
         "The source standings display GD but not GF or GA; those two columns are computed from the fixtures."
