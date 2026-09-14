@@ -669,12 +669,18 @@ export function scorerLines(events, matchId, sideKey, nameOf) {
  * goes to a keeper, which is exactly the mismatch the live app already
  * handles by having an organiser name the winner. Treated as the club honour
  * it actually is.
+ *
+ * `golden_glove` is the award itself, named to a player — COFTA 2026's Shaddy
+ * Farid (0056). Stored under its own type rather than as most_clean_sheets,
+ * because nobody said it was given for clean sheets and the label would claim
+ * it was. A shared award is two rows, and lands in both clubs' cabinets.
  */
 export const ARCHIVE_TROPHY = {
   top_scorer:               'golden_boot',
   top_goalscorer:           'golden_boot',
   player_of_the_tournament: 'player_of_tournament',
   most_clean_sheets:        'golden_glove',
+  golden_glove:             'golden_glove',
 };
 
 /** Which published boards can stand in for a trophy nobody formally awarded. */

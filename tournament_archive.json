@@ -2,8 +2,8 @@
   "archive_meta": {
     "title": "Coptic Football Tournament Archive",
     "compiled": "2026-08-19",
-    "last_extended": "2026-08-24",
-    "editions": 35,
+    "last_extended": "2026-09-14",
+    "editions": 36,
     "sources": [
       "Coptic_Football_Tournament_Archive_2024-2026.pdf (5 rich editions)",
       "Adam notes (8 thin editions)",
@@ -17,7 +17,8 @@
       "COFTA 2014 official report, organiser-supplied full text (groups, both semi-finals, the final own goal, awards)",
       "COFTA 2012 report, organiser-supplied full text (entrants, the 11-1 result, the final)",
       "COFTA 2010 official report, organiser-supplied full text (dates, venue, groups, semi-finals, Ladies COFTA 2010 date)",
-      "https://ukmidcopts.org/news/conafa-2015/ full article text (all eleven CONAFA 2015 entrants)"
+      "https://ukmidcopts.org/news/conafa-2015/ full article text (all eleven CONAFA 2015 entrants)",
+      "tourneyhub.co.uk COFTA 2026 match pages and standings, 16 screenshots taken 14 September 2026 (held by Adam); awards and one forfeit organiser-confirmed"
     ],
     "canonical_authority": "Adam's word is canonical throughout. Published sources fill in detail and are cited. Where a published source contradicts Adam, Adam wins and the discrepancy is logged in the conflict register rather than discarded.",
     "no_tournament_years": [
@@ -158,6 +159,16 @@
           "Croydon"
         ],
         "merge_confidence": "confirmed"
+      },
+      {
+        "canonical": "Kidane Mihret, Willesden",
+        "short": "Kidane Mihret",
+        "aliases": [
+          "Kidane Mihret, Willesden",
+          "Kidane Mihret"
+        ],
+        "merge_confidence": "confirmed",
+        "note": "New with COFTA 2026, their first appearance in the archive. Live id 'km'. 'Kidane Mihret' is the organiser-confirmed spelling although the club's own seal reads 'Kidane Mehret'. Unrelated to Archangel Michael, Hove, whose 2026 slot they took before the draw."
       },
       {
         "canonical": "St Mary & St George, Nottingham",
@@ -2482,6 +2493,296 @@
         "Three Group B matches display goals without team attribution (B-R1, B-R3, B-R4).",
         "Some event pages use shortened player names (Peter, Sebastian, Stefano); reproduced as displayed rather than inferred.",
         "Source does not state a team for any yellow card."
+      ]
+    },
+    {
+      "id": "cofta-2026",
+      "competition": "COFTA",
+      "competition_full": "Coptic Orthodox Football Tournament Association",
+      "year": 2026,
+      "display_name": "COFTA 2026",
+      "category": "men",
+      "date_start": "2026-09-12",
+      "date_end": "2026-09-13",
+      "venue": null,
+      "data_confidence": "full",
+      "source": "tourneyhub.co.uk match pages and league standings, 16 screenshots taken 14 September 2026 (held by Adam); awards and the forfeit organiser-confirmed",
+      "format": "Group A of four playing a single round-robin and Group B of three playing a double round-robin, then semi-finals and a final",
+      "team_count": 7,
+      "match_count": 15,
+      "champion": "Anba Abraam, Brighton",
+      "runner_up": "St Anthony, Rotherham",
+      "final_summary": "Anba Abraam, Brighton 2-1 St Anthony, Rotherham",
+      "competition_note": "Group B matches were played over 15-minute halves; Group A, the semi-finals and the final over 20.",
+      "teams": [
+        "St George, Stevenage",
+        "Archangel Michael, Golders Green",
+        "Kidane Mihret, Willesden",
+        "Pope Kyrillos, Hounslow",
+        "St Anthony, Rotherham",
+        "Anba Abraam, Brighton",
+        "St Shenouda, Croydon"
+      ],
+      "groups": [
+        {
+          "name": "Group A",
+          "winner": "St George, Stevenage",
+          "standings_note": "The source table displays P, W, D, L, GD and Pts. GF and GA are computed from the fixture list and reconcile exactly to the published GD.",
+          "standings": [
+            { "pos": 1, "team": "St George, Stevenage", "p": 3, "w": 2, "d": 1, "l": 0, "gf_derived": 3, "ga_derived": 1, "gd": 2, "pts": 7 },
+            { "pos": 2, "team": "Archangel Michael, Golders Green", "p": 3, "w": 1, "d": 2, "l": 0, "gf_derived": 4, "ga_derived": 3, "gd": 1, "pts": 5 },
+            { "pos": 3, "team": "Kidane Mihret, Willesden", "p": 3, "w": 1, "d": 0, "l": 2, "gf_derived": 3, "ga_derived": 3, "gd": 0, "pts": 3 },
+            { "pos": 4, "team": "Pope Kyrillos, Hounslow", "p": 3, "w": 0, "d": 1, "l": 2, "gf_derived": 5, "ga_derived": 8, "gd": -3, "pts": 1 }
+          ]
+        },
+        {
+          "name": "Group B",
+          "winner": "St Anthony, Rotherham",
+          "standings_note": "The source table displays P, W, D, L, GD and Pts. GF and GA are computed from the fixture list and reconcile exactly to the published GD.",
+          "standings": [
+            { "pos": 1, "team": "St Anthony, Rotherham", "p": 4, "w": 4, "d": 0, "l": 0, "gf_derived": 7, "ga_derived": 0, "gd": 7, "pts": 12 },
+            { "pos": 2, "team": "Anba Abraam, Brighton", "p": 4, "w": 1, "d": 1, "l": 2, "gf_derived": 1, "ga_derived": 2, "gd": -1, "pts": 4 },
+            { "pos": 3, "team": "St Shenouda, Croydon", "p": 4, "w": 0, "d": 1, "l": 3, "gf_derived": 0, "ga_derived": 6, "gd": -6, "pts": 1 }
+          ]
+        }
+      ],
+      "matches": [
+        {
+          "ref": "COFTA26-A-R1", "stage": "group", "group": "Group A", "round": 1,
+          "date": "2026-09-12", "time": "10:30",
+          "home": "Archangel Michael, Golders Green", "away": "St George, Stevenage",
+          "home_score": 0, "away_score": 0, "events_status": "complete",
+          "events": [
+            { "type": "yellow_card", "team": "Archangel Michael, Golders Green", "player": "Simon Fakhouri" }
+          ],
+          "award": { "type": "MOTM", "player": "Joe Howard", "team": "Archangel Michael, Golders Green" }
+        },
+        {
+          "ref": "COFTA26-A-R2", "stage": "group", "group": "Group A", "round": 2,
+          "date": "2026-09-12", "time": "11:30",
+          "home": "Kidane Mihret, Willesden", "away": "Pope Kyrillos, Hounslow",
+          "home_score": 3, "away_score": 1, "events_status": "complete",
+          "events": [
+            { "type": "goal", "team": "Kidane Mihret, Willesden", "player": "Yoel Samuel" },
+            { "type": "goal", "team": "Kidane Mihret, Willesden", "player": "Nathaniel Ghebru" },
+            { "type": "goal", "team": "Kidane Mihret, Willesden", "player": "Lueol Workneh" },
+            { "type": "goal", "team": "Pope Kyrillos, Hounslow", "player": "Natina'el Genene" }
+          ],
+          "award": { "type": "MOTM", "player": "Estifanous Woldemariam", "team": "Kidane Mihret, Willesden" }
+        },
+        {
+          "ref": "COFTA26-A-R3", "stage": "group", "group": "Group A", "round": 3,
+          "date": "2026-09-12", "time": "12:30",
+          "home": "Archangel Michael, Golders Green", "away": "Kidane Mihret, Willesden",
+          "home_score": 1, "away_score": 0, "events_status": "complete",
+          "events": [
+            { "type": "goal", "team": "Archangel Michael, Golders Green", "player": "Jack Brennan" }
+          ],
+          "award": { "type": "MOTM", "player": "Jack Brennan", "team": "Archangel Michael, Golders Green" }
+        },
+        {
+          "ref": "COFTA26-A-R4", "stage": "group", "group": "Group A", "round": 4,
+          "date": "2026-09-12", "time": "14:00",
+          "home": "St George, Stevenage", "away": "Pope Kyrillos, Hounslow",
+          "home_score": 2, "away_score": 1, "events_status": "partial",
+          "events": [
+            { "type": "goal", "team": "St George, Stevenage", "player": "Julian Navanathan" },
+            { "type": "goal", "team": "St George, Stevenage", "player": null, "flag": "scorer_not_displayed" },
+            { "type": "goal", "team": "Pope Kyrillos, Hounslow", "player": "George Coutlakis" }
+          ],
+          "award": { "type": "MOTM", "player": "Julian Navanathan", "team": "St George, Stevenage" },
+          "gap_note": "St George scored twice but the source names one scorer. The second goal is stored without a player."
+        },
+        {
+          "ref": "COFTA26-A-R5", "stage": "group", "group": "Group A", "round": 5,
+          "date": "2026-09-12", "time": "15:00",
+          "home": "Archangel Michael, Golders Green", "away": "Pope Kyrillos, Hounslow",
+          "home_score": 3, "away_score": 3, "events_status": "complete",
+          "events": [
+            { "type": "goal", "team": "Archangel Michael, Golders Green", "player": "Daniel Samaan" },
+            { "type": "goal", "team": "Archangel Michael, Golders Green", "player": "Daniel Samaan" },
+            { "type": "goal", "team": "Archangel Michael, Golders Green", "player": "Andrew Elnazir" },
+            { "type": "goal", "team": "Pope Kyrillos, Hounslow", "player": "Pavly Makar" },
+            { "type": "goal", "team": "Pope Kyrillos, Hounslow", "player": "Youssif Zaki" },
+            { "type": "goal", "team": "Pope Kyrillos, Hounslow", "player": "Alex Hebeish" }
+          ],
+          "award": { "type": "MOTM", "player": "Jack Brennan", "team": "Archangel Michael, Golders Green" }
+        },
+        {
+          "ref": "COFTA26-A-R6", "stage": "group", "group": "Group A", "round": 6,
+          "date": "2026-09-12", "time": "16:00",
+          "home": "St George, Stevenage", "away": "Kidane Mihret, Willesden",
+          "home_score": 1, "away_score": 0, "events_status": "complete",
+          "events": [
+            { "type": "goal", "team": "St George, Stevenage", "player": "Julian Navanathan" }
+          ],
+          "award": { "type": "MOTM", "player": "Julian Navanathan", "team": "St George, Stevenage" }
+        },
+        {
+          "ref": "COFTA26-B-R1", "stage": "group", "group": "Group B", "round": 1,
+          "date": "2026-09-12", "time": "10:30",
+          "home": "Anba Abraam, Brighton", "away": "St Shenouda, Croydon",
+          "home_score": 1, "away_score": 0, "events_status": "complete",
+          "events": [
+            { "type": "goal", "team": "Anba Abraam, Brighton", "player": "Martin Farkas" },
+            { "type": "red_card", "team": "St Shenouda, Croydon", "player": "John Halaka" }
+          ],
+          "award": { "type": "MOTM", "player": "Seb Chotuis", "team": "Anba Abraam, Brighton" }
+        },
+        {
+          "ref": "COFTA26-B-R2", "stage": "group", "group": "Group B", "round": 2,
+          "date": "2026-09-12", "time": "11:30",
+          "home": "St Shenouda, Croydon", "away": "St Anthony, Rotherham",
+          "home_score": 0, "away_score": 2, "events_status": "complete",
+          "events": [
+            { "type": "goal", "team": "St Anthony, Rotherham", "player": "Mitch Robinson" },
+            { "type": "goal", "team": "St Anthony, Rotherham", "player": "Akon Aguek" }
+          ],
+          "award": { "type": "MOTM", "player": "Mitch Robinson", "team": "St Anthony, Rotherham" }
+        },
+        {
+          "ref": "COFTA26-B-R3", "stage": "group", "group": "Group B", "round": 3,
+          "date": "2026-09-12", "time": "12:30",
+          "home": "Anba Abraam, Brighton", "away": "St Anthony, Rotherham",
+          "home_score": 0, "away_score": 1, "events_status": "complete",
+          "events": [
+            { "type": "goal", "team": "St Anthony, Rotherham", "player": "Akon Aguek" }
+          ],
+          "award": { "type": "MOTM", "player": "Akon Aguek", "team": "St Anthony, Rotherham" }
+        },
+        {
+          "ref": "COFTA26-B-R4", "stage": "group", "group": "Group B", "round": 4,
+          "date": "2026-09-12", "time": "14:00",
+          "home": "Anba Abraam, Brighton", "away": "St Shenouda, Croydon",
+          "home_score": 0, "away_score": 0, "events_status": "complete",
+          "events": [],
+          "award": { "type": "MOTM", "player": "Pierre Mikhail", "team": "St Shenouda, Croydon" }
+        },
+        {
+          "ref": "COFTA26-B-R5", "stage": "group", "group": "Group B", "round": 5,
+          "date": "2026-09-12", "time": "15:00",
+          "home": "St Shenouda, Croydon", "away": "St Anthony, Rotherham",
+          "home_score": 0, "away_score": 3, "decided_by": "forfeit", "events_status": "complete",
+          "events": [],
+          "award": { "type": "MOTM", "player": "Shaddy Farid", "team": "St Anthony, Rotherham" },
+          "note": "Forfeit: St Shenouda forfeited and St Anthony were awarded the match 3-0 (organiser-confirmed). No goals were scored, so none are recorded; the source still names a player of the match."
+        },
+        {
+          "ref": "COFTA26-B-R6", "stage": "group", "group": "Group B", "round": 6,
+          "date": "2026-09-12", "time": "16:00",
+          "home": "Anba Abraam, Brighton", "away": "St Anthony, Rotherham",
+          "home_score": 0, "away_score": 1, "events_status": "complete",
+          "events": [
+            { "type": "goal", "team": "St Anthony, Rotherham", "player": "Fnan" }
+          ],
+          "award": { "type": "MOTM", "player": "Youssef Selim", "team": "St Anthony, Rotherham" }
+        },
+        {
+          "ref": "COFTA26-SF1", "stage": "semi_final", "group": null, "round": null,
+          "date": "2026-09-13", "time": "14:00",
+          "home": "St George, Stevenage", "away": "Anba Abraam, Brighton",
+          "home_score": 0, "away_score": 5, "events_status": "complete",
+          "events": [
+            { "type": "goal", "team": "Anba Abraam, Brighton", "player": "Steven Chotuis" },
+            { "type": "goal", "team": "Anba Abraam, Brighton", "player": "Abanob Fakhoury" },
+            { "type": "goal", "team": "Anba Abraam, Brighton", "player": "Martin Farkas" },
+            { "type": "goal", "team": "Anba Abraam, Brighton", "player": "Petr Barkoci" },
+            { "type": "goal", "team": "Anba Abraam, Brighton", "player": "Demas Ramsis" }
+          ],
+          "award": { "type": "MOTM", "player": "John Mikhail", "team": "St George, Stevenage" }
+        },
+        {
+          "ref": "COFTA26-SF2", "stage": "semi_final", "group": null, "round": null,
+          "date": "2026-09-13", "time": "15:00",
+          "home": "St Anthony, Rotherham", "away": "Archangel Michael, Golders Green",
+          "home_score": 5, "away_score": 0, "events_status": "complete",
+          "events": [
+            { "type": "goal", "team": "St Anthony, Rotherham", "player": "Steven Girgis" },
+            { "type": "goal", "team": "St Anthony, Rotherham", "player": "Nathanial Glover" },
+            { "type": "goal", "team": "St Anthony, Rotherham", "player": "Mitch Robinson" },
+            { "type": "goal", "team": "St Anthony, Rotherham", "player": "Mark Girgis" },
+            { "type": "goal", "team": "St Anthony, Rotherham", "player": "Faz Dad" }
+          ],
+          "award": { "type": "MOTM", "player": "Alex Wilcox", "team": "St Anthony, Rotherham" }
+        },
+        {
+          "ref": "COFTA26-FINAL", "stage": "final", "group": null, "round": null,
+          "date": "2026-09-13", "time": "16:00",
+          "home": "Anba Abraam, Brighton", "away": "St Anthony, Rotherham",
+          "home_score": 2, "away_score": 1, "events_status": "complete",
+          "events": [
+            { "type": "goal", "team": "Anba Abraam, Brighton", "player": "Abanob Fakhoury" },
+            { "type": "yellow_card", "team": "Anba Abraam, Brighton", "player": "Demas Ramsis" },
+            { "type": "yellow_card", "team": "Anba Abraam, Brighton", "player": "Alessio Saleh" },
+            { "type": "goal", "team": "Anba Abraam, Brighton", "player": "Demas Ramsis" },
+            { "type": "goal", "team": "St Anthony, Rotherham", "player": "Mark Girgis" }
+          ],
+          "award": { "type": "MOTM", "player": "Abraam Butrous", "team": "Anba Abraam, Brighton" }
+        }
+      ],
+      "goalscorers_note": "Derived from the match events; the source publishes no scoring table. Ties are listed with the two organiser-named golden boot winners first.",
+      "goalscorers": [
+        { "player": "Demas Ramsis", "team": "Anba Abraam, Brighton", "goals": 2 },
+        { "player": "Mitch Robinson", "team": "St Anthony, Rotherham", "goals": 2 },
+        { "player": "Abanob Fakhory", "team": "Anba Abraam, Brighton", "goals": 2 },
+        { "player": "Akon Aguek", "team": "St Anthony, Rotherham", "goals": 2 },
+        { "player": "Daniel Samaan", "team": "Archangel Michael, Golders Green", "goals": 2 },
+        { "player": "Julian Navanathan", "team": "St George, Stevenage", "goals": 2 },
+        { "player": "Mark Girgis", "team": "St Anthony, Rotherham", "goals": 2 },
+        { "player": "Martin Farkas", "team": "Anba Abraam, Brighton", "goals": 2 },
+        { "player": "Alex Hebeish", "team": "Pope Kyrillos, Hounslow", "goals": 1 },
+        { "player": "Andrew Elnazir", "team": "Archangel Michael, Golders Green", "goals": 1 },
+        { "player": "Faz Dad", "team": "St Anthony, Rotherham", "goals": 1 },
+        { "player": "Fnan", "team": "St Anthony, Rotherham", "goals": 1 },
+        { "player": "George Coutlakis", "team": "Pope Kyrillos, Hounslow", "goals": 1 },
+        { "player": "Jack Brennan", "team": "Archangel Michael, Golders Green", "goals": 1 },
+        { "player": "Lueol Workneh", "team": "Kidane Mihret, Willesden", "goals": 1 },
+        { "player": "Natinael Genene", "team": "Pope Kyrillos, Hounslow", "goals": 1 },
+        { "player": "Nathanial Glover", "team": "St Anthony, Rotherham", "goals": 1 },
+        { "player": "Nathaniel Ghebru", "team": "Kidane Mihret, Willesden", "goals": 1 },
+        { "player": "Pavly Makar", "team": "Pope Kyrillos, Hounslow", "goals": 1 },
+        { "player": "Peter Barkoci", "team": "Anba Abraam, Brighton", "goals": 1 },
+        { "player": "Steven Chotuis", "team": "Anba Abraam, Brighton", "goals": 1 },
+        { "player": "Steven Girgis", "team": "St Anthony, Rotherham", "goals": 1 },
+        { "player": "Yoel Samuel", "team": "Kidane Mihret, Willesden", "goals": 1 },
+        { "player": "Youssif Zaki", "team": "Pope Kyrillos, Hounslow", "goals": 1 }
+      ],
+      "man_of_the_match": [
+        { "player": "Jack Brennan", "team": "Archangel Michael, Golders Green", "awards": 2 },
+        { "player": "Julian Navanathan", "team": "St George, Stevenage", "awards": 2 },
+        { "player": "Abraam Butrous", "team": "Anba Abraam, Brighton", "awards": 1 },
+        { "player": "Akon Aguek", "team": "St Anthony, Rotherham", "awards": 1 },
+        { "player": "Alex Wilcox", "team": "St Anthony, Rotherham", "awards": 1 },
+        { "player": "Estifanous Woldemariam", "team": "Kidane Mihret, Willesden", "awards": 1 },
+        { "player": "Joe Howard", "team": "Archangel Michael, Golders Green", "awards": 1 },
+        { "player": "John Mikhail", "team": "St George, Stevenage", "awards": 1 },
+        { "player": "Mitch Robinson", "team": "St Anthony, Rotherham", "awards": 1 },
+        { "player": "Pierre Mikhail", "team": "St Shenouda, Croydon", "awards": 1 },
+        { "player": "Sebastian Chotuis", "team": "Anba Abraam, Brighton", "awards": 1 },
+        { "player": "Shaddy Farid", "team": "St Anthony, Rotherham", "awards": 1 },
+        { "player": "Youssef Selim", "team": "St Anthony, Rotherham", "awards": 1 }
+      ],
+      "cards": [
+        { "player": "Alessio Saleh", "team": "Anba Abraam, Brighton", "yellow": 1 },
+        { "player": "Demas Ramsis", "team": "Anba Abraam, Brighton", "yellow": 1 },
+        { "player": "Simon Fakhouri", "team": "Archangel Michael, Golders Green", "yellow": 1 },
+        { "player": "John Halaka", "team": "St Shenouda, Croydon", "red": 1 }
+      ],
+      "awards": {
+        "top_scorer": [
+          { "player": "Demas Ramsis", "team": "Anba Abraam, Brighton", "note": "Shared golden boot, organiser-confirmed. See D9." },
+          { "player": "Mitch Robinson", "team": "St Anthony, Rotherham", "note": "Shared golden boot, organiser-confirmed as 'Mitch'. Mitch Robinson is the only Mitch in the 2026 record. See D9." }
+        ],
+        "golden_glove": { "player": "Shaddy Farid", "team": "St Anthony, Rotherham" },
+        "player_of_the_tournament": { "player": "Jack Brennan", "team": "Archangel Michael, Golders Green" }
+      },
+      "known_gaps": [
+        "No minutes are displayed for any event.",
+        "No venue or pitch is displayed.",
+        "No assists are displayed.",
+        "St George 2-1 Pope Kyrillos: one of St George's goals has no scorer displayed.",
+        "St Shenouda 0-3 St Anthony was a forfeit, so its three goals have no scorers by design.",
+        "The source standings display GD but not GF or GA; those two columns are computed from the fixtures."
       ]
     },
     {
@@ -7212,6 +7513,14 @@
         "issue": "A published source calls COFTA 2014 'the 10th annual' tournament; Adam's chronology makes it the 9th.",
         "detail": "The 2014 blog describes that year's tournament as the 10th annual. Adam's roll gives a first edition in 2005 and NO tournament in 2013, which makes 2014 the ninth: 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2014. The published claim would require either a pre-2005 start or a tournament in 2013.",
         "resolution": "Adam's chronology is canonical and is what the archive stores. The published claim is recorded here as a source discrepancy. UNRESOLVED and non-blocking - it changes no stored value, and may simply be the source counting inclusively or forgetting the missing year."
+      },
+      {
+        "id": "D9",
+        "severity": "low",
+        "scope": "cofta-2026",
+        "issue": "The shared golden boot does not follow from the event record.",
+        "detail": "Adam confirms the golden boot was shared by Demas Ramsis (Brighton) and 'Mitch' - Mitch Robinson (Rotherham), the only Mitch in the 2026 record. The tourneyhub events give both of them two goals, but six others also have two: Abanob Fakhory, Akon Aguek, Daniel Samaan, Julian Navanathan, Mark Girgis and Martin Farkas. One St George goal has no scorer displayed. The tie-break the organisers used, if any, is not recorded.",
+        "resolution": "The awards are the organiser's and stand as awards. The goalscorer board is derived from the events and keeps all eight on two, listing the two winners first so the board-stands-in-for-trophy rule cannot hand a golden boot to a third club. UNRESOLVED as to the tie-break; non-blocking."
       }
     ],
     "open_questions_for_adam": [
@@ -7230,6 +7539,10 @@
       {
         "id": "Q12",
         "question": "Birmingham: one Coptic church or two? The registry holds St Mary & Archangel Michael, Birmingham (from the CONAFA 2026 data, alias 'Birmingham'). The CONAFA 2015 report and the COFTA 2017 joint entrant both name Birmingham's club as St Mary & St Mark. Both rows now exist and NEITHER has been merged into the other. If Birmingham has two churches, this is correct as it stands. If one of the two names is wrong, say which - it cannot be inferred from the sources."
+      },
+      {
+        "id": "Q14",
+        "question": "COFTA 2026: is 'Faz Dad' (Rotherham, scored in the semi-final) the same player as Farhan Dad (Nottingham, CONAFA 2026)? Faz is a common short form of Farhan, and the Girgis brothers played for both clubs across those two tournaments, so it is plausible. It is NOT merged: a nickname across two clubs is exactly the held-back pattern of Q11."
       }
     ],
     "resolved": [
@@ -7322,10 +7635,11 @@
         "canonical": "Abanob Fakhory",
         "variants": [
           "Abanoub Fakhoury",
-          "Abanob Fakhory"
+          "Abanob Fakhory",
+          "Abanob Fakhoury"
         ],
         "confidence": "high",
-        "rationale": "Same Brighton forward; spelling settles from COFTA 2024/25 form to CONAFA/Ark Cup form.",
+        "rationale": "Same Brighton forward; spelling settles from COFTA 2024/25 form to CONAFA/Ark Cup form. COFTA 2026 prints a third blend of the two, 'Abanob Fakhoury'.",
         "appearances": {
           "COFTA 2024": [
             "Anba Abraam, Brighton"
@@ -7338,6 +7652,9 @@
           ],
           "The Ark Cup 2026": [
             "Brighton"
+          ],
+          "COFTA 2026": [
+            "Anba Abraam, Brighton"
           ]
         }
       },
@@ -7472,16 +7789,20 @@
         "canonical": "Sebastian Chotuis",
         "variants": [
           "Sebastian",
-          "Sebastian Chotuis"
+          "Sebastian Chotuis",
+          "Seb Chotuis"
         ],
         "confidence": "high",
-        "rationale": "Brighton. Same first-name-only pattern.",
+        "rationale": "Brighton. Same first-name-only pattern. COFTA 2026's 'Seb Chotuis' is the standard short form with the identical surname at the same club. Not Steven Chotuis, who is a separate Brighton player in the same edition.",
         "appearances": {
           "COFTA 2025": [
             "(unattributed)"
           ],
           "The Ark Cup 2026": [
             "Brighton"
+          ],
+          "COFTA 2026": [
+            "Anba Abraam, Brighton"
           ]
         }
       },
@@ -7489,16 +7810,37 @@
         "canonical": "Peter Barkoci",
         "variants": [
           "Peter",
-          "Peter Barkoci"
+          "Peter Barkoci",
+          "Petr Barkoci"
         ],
         "confidence": "medium",
-        "rationale": "Brighton. 'Peter' is common enough that this is the weakest of the first-name expansions.",
+        "rationale": "Brighton. 'Peter' is common enough that this is the weakest of the first-name expansions. COFTA 2026's 'Petr Barkoci' is the Czech/Slovak spelling of the same name with the identical surname at the same club.",
         "appearances": {
           "COFTA 2025": [
             "Anba Abraam, Brighton"
           ],
           "The Ark Cup 2026": [
             "Brighton"
+          ],
+          "COFTA 2026": [
+            "Anba Abraam, Brighton"
+          ]
+        }
+      },
+      {
+        "canonical": "Natinael Genene",
+        "variants": [
+          "Natinael Genene",
+          "Natina'el Genene"
+        ],
+        "confidence": "high",
+        "rationale": "Pope Kyrillos. COFTA 2026 prints the name with an apostrophe; same name, same surname, same club.",
+        "appearances": {
+          "The Ark Cup 2026": [
+            "SMPK"
+          ],
+          "COFTA 2026": [
+            "Pope Kyrillos, Hounslow"
           ]
         }
       },

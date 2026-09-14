@@ -585,6 +585,29 @@ test('trophyCabinet fills a missing trophy from the board that stood in for it',
   eq(r.honours.some(h => h.player === 'Not a leader'), false, 'rank 3 is not an honour');
 });
 
+test('trophyCabinet: a named golden glove and a SHARED golden boot land in every winning club', () => {
+  // COFTA 2026's shape: two top_scorer rows for two clubs, a golden_glove to a
+  // player, and a derived board whose rank 1 is one of the two winners.
+  const eds = [{ id: 'c26', competition: 'COFTA', year: 2026, champion_team_id: 'bri' }];
+  const awards = [
+    { edition_id: 'c26', award_type: 'top_scorer', team_id: 'bri', player_canonical: 'Demas Ramsis' },
+    { edition_id: 'c26', award_type: 'top_scorer', team_id: 'rot', player_name: 'Mitch',
+      player_canonical: 'Mitch Robinson' },
+    { edition_id: 'c26', award_type: 'golden_glove', team_id: 'rot', player_name: 'Shaddy Farid' },
+  ];
+  const boards = [
+    { edition_id: 'c26', board_type: 'goalscorer', rank: 1, team_id: 'bri', player_name: 'Demas Ramsis' },
+    { edition_id: 'c26', board_type: 'goalscorer', rank: 3, team_id: 'gg', player_name: 'Tied on two' },
+  ];
+  const c = (id) => M.trophyCabinet(id, { editions: eds, awards, boards }).honours;
+  eq(c('rot').map(h => [h.trophy, h.player]).sort(),
+     [['golden_boot', 'Mitch Robinson'], ['golden_glove', 'Shaddy Farid']],
+     'Rotherham holds both, under the canonical spelling');
+  eq(c('bri').map(h => [h.trophy, h.source]), [['golden_boot', 'award']],
+     'Brighton holds its half once, not again from the board');
+  eq(c('gg').length, 0, 'a player tied on goals but ranked below the winners is not handed a boot');
+});
+
 test('trophyCabinet on an unknown club is empty rather than throwing', () => {
   const r = M.trophyCabinet(null, {});
   eq([r.finals.length, r.honours.length, r.alsoCompeted.length], [0, 0, 0], 'all empty');

@@ -49,7 +49,7 @@ the bare domain).
   asset, and bump `VERSION` in the next commit.
 - Commit messages say what changed **and why**, one concern per commit.
 - Migrations live in `supabase/migrations/`, numbered, one concern each,
-  currently `0001` … `0054`. Apply to the live DB via the Supabase dashboard
+  currently `0001` … `0056`. Apply to the live DB via the Supabase dashboard
   SQL editor or the MCP connector. Note the connector records its own
   timestamped version strings (`20260817081714`), so a file numbered `0018`
   never "claims" 0018 in `supabase_migrations.schema_migrations`.
@@ -508,7 +508,21 @@ The fifth tab is **Stats** (the view id and `state.award` are still spelled
 - `reset_tournament()` clears `trophy_awards` along with events, shoot-outs
   and overrides.
 
-## Current state (24 August 2026)
+## Current state (14 September 2026)
+
+- **COFTA 2026 IS OVER** (12–13 September; Brighton beat Rotherham 2–1). The
+  results were kept on tourneyhub.co.uk, not in this app, and are now in
+  History as a full edition (`0056`). **The next target is CONAFA 2027.** The
+  bullets below this one are the state the app reached before the weekend and
+  are kept as the record of how it was prepared.
+- **THE LIVE TABLES ARE EMPTY, DELIBERATELY** (`0055`). No players, no
+  managers, no events; all fifteen fixtures `scheduled` 0–0. The squads were
+  **deleted, not deactivated** — every name was a dry-run invention, and there
+  is nothing to reactivate. One leftover test goal (4 September, in a Group A
+  match stuck in the first half) had to go first because `match_events`
+  references `players`; that match was reset with it. Clubs, crests, colours,
+  labels, the timetable and push subscriptions are untouched. Re-seeding for
+  the next tournament starts from here.
 
 - **THE REAL DRAW IS IN.** `0042` replaced the rehearsal fixture list with the
   confirmed timetable: seven clubs, twelve group matches on Saturday, three
@@ -1020,12 +1034,12 @@ cannot be dismissed by the same mis-tap that opened it.
 
 ## History: the archive of previous tournaments
 
-**Thirty-five finished tournaments, 2005–2026.** `0021` imported thirteen from
+**Thirty-six finished tournaments, 2005–2026** (COFTA 2026 added by `0056`). `0021` imported thirteen from
 2022–2026, `0026` backfilled twenty-one reaching back to the first COFTA in
 2005, `0029` added COSTA 2023, and `0033`–`0041` reworked nine areas at once:
 the CONAFA gap, the last two unknown COFTA champions, three registry clubs,
 five entrant lists and full narrative records for COFTA 2009, 2010, 2012 and
-2014. Five editions survive in full; the rest range from a year and a champion
+2014. Six editions survive in full; the rest range from a year and a champion
 to a group table with named scorers. **Thin records stay thin** — no
 synthesised fixtures, no zero-filled stats, and `null` never rendered as `0`.
 
@@ -1048,13 +1062,45 @@ for Brighton. Three things in that are worth carrying forward.
   Kensington club; Birmingham is a Midlands club that has never played in
   COSTA. Resolved by id, and asserted not to have landed on either of the
   other two.
-- **THE SPELLING WAS FLAGGED, NOT DECIDED.** Adam gave the name as "Demas
-  **Ramses**"; all thirty existing rows for the same man spell it "Demas
-  **Ramsis**". It is written as Ramsis so the archive does not hold two
-  spellings of one player — the exact failure `player_canonical` exists to
-  prevent — and `0054` asserts that no row anywhere spells it Ramses. **If
-  Ramses is right, thirty rows are wrong**, and that is a rename of the whole
-  record rather than a side effect of adding one award. Still open.
+- **THE SPELLING WAS FLAGGED, NOT DECIDED — and is now closed.** Adam gave
+  the name as "Demas **Ramses**"; all thirty existing rows for the same man
+  spell it "Demas **Ramsis**". It was written as Ramsis so the archive would not
+  hold two spellings of one player, and `0054` asserts no row spells it Ramses.
+  **Closed 14 September:** Adam's own COFTA 2026 awards give "Demas Ramsis",
+  and so do the tourneyhub pages. Ramsis is right; nothing needs renaming.
+
+**COFTA 2026 went in as a full edition** (`0056`, 14 September), transcribed
+from sixteen tourneyhub.co.uk screenshots. What is non-obvious about it:
+
+- **KIDANE MIHRET HAD NO ARCHIVE ROW** — 2026 was their first tournament. Added
+  under the uuidv5 team scheme (re-verified against East London's id) with
+  `live_team_id = 'km'`, so History draws the live crest. The Hove row is a
+  different club and is untouched; `0056` asserts Hove is not a 2026 entrant.
+- **The source gives no minutes, assists, venue or GF/GA.** Every event does
+  sit under HOME or AWAY, so clubs are read, not inferred. GF/GA go in
+  `gf_derived`/`ga_derived` and are asserted to reconcile with the published GD.
+- **A FORFEIT HAS A SCORE AND NO GOALS.** St Shenouda 0–3 St Anthony
+  (organiser-confirmed) carries `decided_by = 'forfeit'`, no goal events, and a
+  `notes.note` that renders under the fixture. The source still named a player
+  of the match for it, kept as shown and flagged.
+- **One St George goal has no scorer displayed**: stored with its club and no
+  player, flag `scorer_not_displayed`, match `partial`. The migration asserts
+  every non-forfeit match's goal events add up to its score, per side.
+- **`golden_glove` is its own award type** (Shaddy Farid). Not
+  `most_clean_sheets` — nobody said it was for clean sheets, and the label
+  would have claimed so. `ARCHIVE_TROPHY` maps it to the golden glove trophy.
+- **THE SHARED GOLDEN BOOT IS NOT WHAT THE EVENTS SAY (D9).** Demas Ramsis and
+  "Mitch" (Mitch Robinson, the only Mitch in 2026) are the organiser's awards;
+  eight players have two goals. The derived goalscorer board lists the two
+  winners first among the tied **on purpose**: `trophyCabinet` reads a rank-1
+  board row as a golden boot for a club with no award, so ranking anyone else
+  first would give a third club a trophy nobody awarded. Asserted in `0056`,
+  tested in `model_test.mjs`.
+- **Four spellings merged, one held back.** Seb Chotuis, Petr Barkoci, Abanob
+  Fakhoury and Natina'el Genene join existing players (same surname, same
+  club). **"Faz Dad" is NOT merged into Farhan Dad** — a nickname across two
+  clubs is the Q11 pattern — and is open as Q14. Steven Chotuis is a different
+  Brighton player from Seb, in the same edition.
 
 - **Two COFTA years have no tournament at all: 2013 and 2020**, and **CONAFA
   did not run for five years, 2018 to 2022.** There is no edition row for any

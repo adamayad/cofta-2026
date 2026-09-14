@@ -5,10 +5,10 @@
  * from timestamps, so it ticks smoothly at 60fps between polls and never
  * lags. Admins get the same views plus the write controls.
  */
-import { CREST } from './crests.js?b=cofta-v98';
-import * as api from './api.js?b=cofta-v98';
-import * as M from './model.js?b=cofta-v98';
-import { WriteQueue } from './queue.js?b=cofta-v98';
+import { CREST } from './crests.js?b=cofta-v99';
+import * as api from './api.js?b=cofta-v99';
+import * as M from './model.js?b=cofta-v99';
+import { WriteQueue } from './queue.js?b=cofta-v99';
 
 /** This build, read off our own module URL so it can never disagree with it. */
 const BUILD = new URL(import.meta.url).searchParams.get('b') ?? 'dev';
@@ -2423,6 +2423,7 @@ function archAwards(d) {
   const LAB = {
     player_of_the_tournament: 'Player of the tournament',
     top_scorer: 'Top scorer', most_clean_sheets: 'Most clean sheets',
+    golden_glove: 'Golden glove',
   };
   // The canonical spelling, not the source's. `player_name` holds the string
   // exactly as its source printed it — that is what the column is for, and

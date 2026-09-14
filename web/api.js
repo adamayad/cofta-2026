@@ -247,7 +247,7 @@ export async function firePush(matchId, kind, opts = {}) {
  * crests — the files and the database were both right, and devices still
  * drew monograms.
  */
-const ARCHIVE_V = 'v17';   // v17: 0054 COSTA 2023 runner-up and player of the tournament
+const ARCHIVE_V = 'v18';   // v18: 0056 COFTA 2026 edition, Kidane Mihret registered
 const cacheKey = (what) => `cofta.archive.${ARCHIVE_V}.${what}`;
 
 /** Bumping the version orphans the previous one, and localStorage is a small
