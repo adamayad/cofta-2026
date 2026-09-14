@@ -247,7 +247,7 @@ export async function firePush(matchId, kind, opts = {}) {
  * crests — the files and the database were both right, and devices still
  * drew monograms.
  */
-const ARCHIVE_V = 'v18';   // v18: 0056 COFTA 2026 edition, Kidane Mihret registered
+const ARCHIVE_V = 'v19';   // v19: 0057 Faz Dad is Farhan Dad; D9 closed
 const cacheKey = (what) => `cofta.archive.${ARCHIVE_V}.${what}`;
 
 /** Bumping the version orphans the previous one, and localStorage is a small

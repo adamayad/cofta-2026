@@ -49,7 +49,7 @@ the bare domain).
   asset, and bump `VERSION` in the next commit.
 - Commit messages say what changed **and why**, one concern per commit.
 - Migrations live in `supabase/migrations/`, numbered, one concern each,
-  currently `0001` … `0056`. Apply to the live DB via the Supabase dashboard
+  currently `0001` … `0057`. Apply to the live DB via the Supabase dashboard
   SQL editor or the MCP connector. Note the connector records its own
   timestamped version strings (`20260817081714`), so a file numbered `0018`
   never "claims" 0018 in `supabase_migrations.schema_migrations`.
@@ -1095,12 +1095,17 @@ from sixteen tourneyhub.co.uk screenshots. What is non-obvious about it:
   winners first among the tied **on purpose**: `trophyCabinet` reads a rank-1
   board row as a golden boot for a club with no award, so ranking anyone else
   first would give a third club a trophy nobody awarded. Asserted in `0056`,
-  tested in `model_test.mjs`.
-- **Four spellings merged, one held back.** Seb Chotuis, Petr Barkoci, Abanob
-  Fakhoury and Natina'el Genene join existing players (same surname, same
-  club). **"Faz Dad" is NOT merged into Farhan Dad** — a nickname across two
-  clubs is the Q11 pattern — and is open as Q14. Steven Chotuis is a different
-  Brighton player from Seb, in the same edition.
+  tested in `model_test.mjs`. **Adam confirmed no tie-break was used**
+  (`0057`), and D9 is closed with the disagreement kept: the events are either
+  incomplete or don't show what the award rested on. **Do not "fix" the board
+  or the awards to agree with each other.**
+- **Five spellings merged.** Seb Chotuis, Petr Barkoci, Abanob Fakhoury and
+  Natina'el Genene join existing players (same surname, same club). **"Faz Dad"
+  was held back** — a nickname across two clubs is the Q11 pattern — **until
+  Adam confirmed he is Farhan Dad** (Q14, `0057`): Nottingham at CONAFA 2026,
+  Rotherham at COFTA 2026. That he answered yes does not loosen the rule; it is
+  why the rule asks. Steven Chotuis is a different Brighton player from Seb, in
+  the same edition.
 
 - **Two COFTA years have no tournament at all: 2013 and 2020**, and **CONAFA
   did not run for five years, 2018 to 2022.** There is no edition row for any

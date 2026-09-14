@@ -2732,7 +2732,7 @@
         { "player": "Martin Farkas", "team": "Anba Abraam, Brighton", "goals": 2 },
         { "player": "Alex Hebeish", "team": "Pope Kyrillos, Hounslow", "goals": 1 },
         { "player": "Andrew Elnazir", "team": "Archangel Michael, Golders Green", "goals": 1 },
-        { "player": "Faz Dad", "team": "St Anthony, Rotherham", "goals": 1 },
+        { "player": "Farhan Dad", "team": "St Anthony, Rotherham", "goals": 1 },
         { "player": "Fnan", "team": "St Anthony, Rotherham", "goals": 1 },
         { "player": "George Coutlakis", "team": "Pope Kyrillos, Hounslow", "goals": 1 },
         { "player": "Jack Brennan", "team": "Archangel Michael, Golders Green", "goals": 1 },
@@ -7519,8 +7519,9 @@
         "severity": "low",
         "scope": "cofta-2026",
         "issue": "The shared golden boot does not follow from the event record.",
-        "detail": "Adam confirms the golden boot was shared by Demas Ramsis (Brighton) and 'Mitch' - Mitch Robinson (Rotherham), the only Mitch in the 2026 record. The tourneyhub events give both of them two goals, but six others also have two: Abanob Fakhory, Akon Aguek, Daniel Samaan, Julian Navanathan, Mark Girgis and Martin Farkas. One St George goal has no scorer displayed. The tie-break the organisers used, if any, is not recorded.",
-        "resolution": "The awards are the organiser's and stand as awards. The goalscorer board is derived from the events and keeps all eight on two, listing the two winners first so the board-stands-in-for-trophy rule cannot hand a golden boot to a third club. UNRESOLVED as to the tie-break; non-blocking."
+        "detail": "Adam confirms the golden boot was shared by Demas Ramsis (Brighton) and 'Mitch' - Mitch Robinson (Rotherham), the only Mitch in the 2026 record. The tourneyhub events give both of them two goals, but six others also have two: Abanob Fakhory, Akon Aguek, Daniel Samaan, Julian Navanathan, Mark Girgis and Martin Farkas. One St George goal has no scorer displayed. Adam confirms, 14 September 2026, that NO tie-break was used.",
+        "resolution": "The awards are the organiser's and stand as awards: canonical authority. The discrepancy with the event record is kept, not reconciled - no tie-break explains it, so either the tourneyhub events are incomplete or the award was decided on something they do not show, and the archive cannot tell which. The goalscorer board is derived from the events and keeps all eight on two, listing the two winners first so the board-stands-in-for-trophy rule cannot hand a golden boot to a third club. RESOLVED as far as the archive can take it; do not 'fix' the board or the awards to agree with each other.",
+        "status": "resolved"
       }
     ],
     "open_questions_for_adam": [
@@ -7539,13 +7540,13 @@
       {
         "id": "Q12",
         "question": "Birmingham: one Coptic church or two? The registry holds St Mary & Archangel Michael, Birmingham (from the CONAFA 2026 data, alias 'Birmingham'). The CONAFA 2015 report and the COFTA 2017 joint entrant both name Birmingham's club as St Mary & St Mark. Both rows now exist and NEITHER has been merged into the other. If Birmingham has two churches, this is correct as it stands. If one of the two names is wrong, say which - it cannot be inferred from the sources."
-      },
-      {
-        "id": "Q14",
-        "question": "COFTA 2026: is 'Faz Dad' (Rotherham, scored in the semi-final) the same player as Farhan Dad (Nottingham, CONAFA 2026)? Faz is a common short form of Farhan, and the Girgis brothers played for both clubs across those two tournaments, so it is plausible. It is NOT merged: a nickname across two clubs is exactly the held-back pattern of Q11."
       }
     ],
     "resolved": [
+      {
+        "id": "Q14",
+        "answer": "ONE MAN. Organiser ruling, 14 September 2026: 'Faz Dad', who scored for Rotherham in the COFTA 2026 semi-final, is Farhan Dad, who played for Nottingham at CONAFA 2026. Merged under the canonical 'Farhan Dad'; 'Faz Dad' is kept as the variant the tourneyhub page printed. This does NOT loosen the Q11 rule: that nicknames across two clubs are held back until Adam answers is exactly why this one waited for him."
+      },
       {
         "id": "Q13",
         "answer": "ONE MAN. Organiser ruling, 24 August 2026: the Mina Muharib who opened Brighton's 2014 semi-final and the Mina Muharib who was Brighton's top scorer in 2016 are the same person. Note that the question as originally written said CONAFA 2016; the 2016 record is a COFTA one, so the two appearances are two years apart in the SAME competition for the same club, which is a good deal less surprising than the question made it sound. In practice this required no re-keying: both records already carried player_canonical 'Mina Muharib', so every aggregate that groups on the canonical was already treating them as one player. What changes is that the archive now says so instead of hedging."
@@ -7841,6 +7842,23 @@
           ],
           "COFTA 2026": [
             "Pope Kyrillos, Hounslow"
+          ]
+        }
+      },
+      {
+        "canonical": "Farhan Dad",
+        "variants": [
+          "Farhan Dad",
+          "Faz Dad"
+        ],
+        "confidence": "confirmed",
+        "rationale": "Organiser-confirmed (Q14). Faz is his short form; he played for Nottingham at CONAFA 2026 and Rotherham at COFTA 2026, the same two clubs the Girgis brothers moved between.",
+        "appearances": {
+          "CONAFA 2026": [
+            "Nottingham"
+          ],
+          "COFTA 2026": [
+            "St Anthony, Rotherham"
           ]
         }
       },
