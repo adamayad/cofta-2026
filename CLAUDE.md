@@ -49,7 +49,7 @@ the bare domain).
   asset, and bump `VERSION` in the next commit.
 - Commit messages say what changed **and why**, one concern per commit.
 - Migrations live in `supabase/migrations/`, numbered, one concern each,
-  currently `0001` … `0058`. Apply to the live DB via the Supabase dashboard
+  currently `0001` … `0059`. Apply to the live DB via the Supabase dashboard
   SQL editor or the MCP connector. Note the connector records its own
   timestamped version strings (`20260817081714`), so a file numbered `0018`
   never "claims" 0018 in `supabase_migrations.schema_migrations`.
@@ -1052,7 +1052,7 @@ cannot be dismissed by the same mis-tap that opened it.
 
 ## History: the archive of previous tournaments
 
-**Thirty-six finished tournaments, 2005–2026** (COFTA 2026 added by `0056`). `0021` imported thirteen from
+**Thirty-seven finished tournaments, 2005–2026** (COFTA 2026 added by `0056`, COSTA 2026 by `0059`). `0021` imported thirteen from
 2022–2026, `0026` backfilled twenty-one reaching back to the first COFTA in
 2005, `0029` added COSTA 2023, and `0033`–`0041` reworked nine areas at once:
 the CONAFA gap, the last two unknown COFTA champions, three registry clubs,
@@ -1132,6 +1132,32 @@ from sixteen tourneyhub.co.uk screenshots. What is non-obvious about it:
   spelt with a K as given: the archive already holds George Coutlakis and Oti
   Koutlakis at the same club, so the family's two spellings are not a typo to
   tidy.
+
+**COSTA 2026 went in as a full edition** (`0059`, 1 December), from 23
+screenshots of the tournament app: a 21-match round-robin of seven, semi-finals
+1st v 4th and 2nd v 3rd, Brighton 3–2 Golders Green in the final. Worth
+carrying forward:
+
+- **The table showed only P, W, D, L and Pts — not even GD.** `archTable` now
+  handles that: when `gd` is null and GF/GA are derived, it computes GD, mutes
+  it with them, and the note stops claiming a "published GD" that never
+  existed. `0059` asserts every published figure against the 21 results.
+- **The semi-final scores are unknown; the winners are not.** The bracket plus
+  Adam's final score settles who went through, so both semis are stored the
+  `0049`/`0050` way — winner and loser, no score, a gap note — never a
+  guessed scoreline.
+- **21 goals have no scorer displayed** (every Golders Green goal, one Hove,
+  two Kidane Mihret): stored with the club and no player, as in `0056`.
+  **Golders Green 3–0 Kidane Mihret shows no goals at all** — three line-up
+  names and no events, which is also what a forfeit looks like. Score-only,
+  nobody credited, open as Q15.
+- **Brighton players turned out for Worthing.** Adam confirmed Giorgio,
+  Oukeen, Leon and Peter there are Giorgio Shokralla, Oukeen Asad, Leon
+  Lawandi and Peter Barkoci, all Brighton elsewhere. "Keyro" (Brighton) is
+  NOT tied to Keyroulos Fakhory — no ruling.
+- **No awards are known.** Demas Ramsis tops the derived board on 14, so the
+  board-stands-in rule puts a golden boot in Brighton's cabinet; flagged on the
+  row, since 21 goals are unnamed.
 
 - **Two COFTA years have no tournament at all: 2013 and 2020**, and **CONAFA
   did not run for five years, 2018 to 2022.** There is no edition row for any

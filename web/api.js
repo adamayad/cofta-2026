@@ -247,7 +247,7 @@ export async function firePush(matchId, kind, opts = {}) {
  * crests — the files and the database were both right, and devices still
  * drew monograms.
  */
-const ARCHIVE_V = 'v20';   // v20: 0058 COFTA 2026 Pope Kyrillos assists
+const ARCHIVE_V = 'v21';   // v21: 0059 COSTA 2026 edition
 const cacheKey = (what) => `cofta.archive.${ARCHIVE_V}.${what}`;
 
 /** Bumping the version orphans the previous one, and localStorage is a small

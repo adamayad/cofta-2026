@@ -2,8 +2,8 @@
   "archive_meta": {
     "title": "Coptic Football Tournament Archive",
     "compiled": "2026-08-19",
-    "last_extended": "2026-09-14",
-    "editions": 36,
+    "last_extended": "2026-12-01",
+    "editions": 37,
     "sources": [
       "Coptic_Football_Tournament_Archive_2024-2026.pdf (5 rich editions)",
       "Adam notes (8 thin editions)",
@@ -18,7 +18,8 @@
       "COFTA 2012 report, organiser-supplied full text (entrants, the 11-1 result, the final)",
       "COFTA 2010 official report, organiser-supplied full text (dates, venue, groups, semi-finals, Ladies COFTA 2010 date)",
       "https://ukmidcopts.org/news/conafa-2015/ full article text (all eleven CONAFA 2015 entrants)",
-      "tourneyhub.co.uk COFTA 2026 match pages and standings, 16 screenshots taken 14 September 2026 (held by Adam); awards and one forfeit organiser-confirmed"
+      "tourneyhub.co.uk COFTA 2026 match pages and standings, 16 screenshots taken 14 September 2026 (held by Adam); awards and one forfeit organiser-confirmed",
+      "COSTA 2026 tournament app match pages, league table and knockout bracket, 23 screenshots (Adam, 1 December 2026); final score organiser-supplied"
     ],
     "canonical_authority": "Adam's word is canonical throughout. Published sources fill in detail and are cited. Where a published source contradicts Adam, Adam wins and the discrepancy is logged in the conflict register rather than discarded.",
     "no_tournament_years": [
@@ -2842,6 +2843,86 @@
         "No venue.",
         "No other goalscorers or player data.",
         "Team list may be incomplete; only entrants named in the notes are recorded."
+      ]
+    },
+    {
+      "id": "costa-2026",
+      "competition": "COSTA",
+      "year": 2026,
+      "display_name": "COSTA 2026",
+      "category": "men",
+      "date_start": "2026-11-28",
+      "date_end": null,
+      "venue": null,
+      "data_confidence": "full",
+      "source": "Tournament app match pages, league table and knockout bracket, 23 screenshots (Adam, 1 December 2026); final score organiser-supplied",
+      "format": "Seven teams in a single round-robin league, then semi-finals (1st v 4th, 2nd v 3rd) and a final",
+      "team_count": 7,
+      "match_count": 24,
+      "champion": "Anba Abraam, Brighton",
+      "runner_up": "Archangel Michael, Golders Green",
+      "final_summary": "Anba Abraam, Brighton 3-2 Archangel Michael, Golders Green",
+      "competition_note": "Golders Green finished third ahead of Croydon on 11 points each. Croydon won the meeting between them 2-1; Golders Green had the better goal difference, +13 to +7.",
+      "teams": [
+        "Anba Abraam, Brighton",
+        "St Demiana & Pope Kyrillos VI, Worthing",
+        "Archangel Michael, Golders Green",
+        "St Shenouda, Croydon",
+        "Pope Kyrillos, Hounslow",
+        "Kidane Mihret, Willesden",
+        "Hove"
+      ],
+      "groups": [
+        {
+          "name": "League",
+          "standings_note": "The source table shows P, W, D, L and Pts only. GF, GA and GD are computed from the fixtures; every published figure agrees with the results.",
+          "standings": [
+            { "pos": 1, "team": "Anba Abraam, Brighton", "p": 6, "w": 4, "d": 1, "l": 1, "pts": 13, "gf_derived": 34, "ga_derived": 11 },
+            { "pos": 2, "team": "St Demiana & Pope Kyrillos VI, Worthing", "p": 6, "w": 3, "d": 3, "l": 0, "pts": 12, "gf_derived": 19, "ga_derived": 7 },
+            { "pos": 3, "team": "Archangel Michael, Golders Green", "p": 6, "w": 3, "d": 2, "l": 1, "pts": 11, "gf_derived": 21, "ga_derived": 8 },
+            { "pos": 4, "team": "St Shenouda, Croydon", "p": 6, "w": 3, "d": 2, "l": 1, "pts": 11, "gf_derived": 17, "ga_derived": 10 },
+            { "pos": 5, "team": "Pope Kyrillos, Hounslow", "p": 6, "w": 1, "d": 2, "l": 3, "pts": 5, "gf_derived": 18, "ga_derived": 19 },
+            { "pos": 6, "team": "Kidane Mihret, Willesden", "p": 6, "w": 1, "d": 2, "l": 3, "pts": 5, "gf_derived": 14, "ga_derived": 15 },
+            { "pos": 7, "team": "Hove", "p": 6, "w": 0, "d": 0, "l": 6, "pts": 0, "gf_derived": 7, "ga_derived": 60 }
+          ]
+        }
+      ],
+      "matches_note": "Goals are listed as [club, source name, count]; a null name is a goal displayed without a scorer. Canonical identities are applied in migration 0059. A boot-and-ball icon is read as an assist.",
+      "matches": [
+        { "ref": "COSTA26-L01", "time": "12:00", "home": "St Shenouda, Croydon", "away": "St Demiana & Pope Kyrillos VI, Worthing", "score": "1-1", "goals": [["Worthing", "Sam Botrous", 1], ["Croydon", "Matthew Fattas", 1, "assist: Efe Opone"]] },
+        { "ref": "COSTA26-L02", "time": "12:00", "home": "Pope Kyrillos, Hounslow", "away": "Hove", "score": "9-2", "goals": [["Hounslow", "Adrian Bogdahdy", 1], ["Hounslow", "Amanuel Taragekn", 1], ["Hounslow", "Daniel Kyriacou", 1], ["Hounslow", "George Coutlakis", 4], ["Hounslow", "George Gamil", 2], ["Hove", "Emad Faltaous", 1], ["Hove", "Girgis Kozman", 1]] },
+        { "ref": "COSTA26-L03", "time": "12:30", "home": "Kidane Mihret, Willesden", "away": "St Shenouda, Croydon", "score": "0-2", "goals": [["Croydon", "Nico", 1], ["Croydon", "Michael Dryas", 1]] },
+        { "ref": "COSTA26-L04", "time": "12:30", "home": "Archangel Michael, Golders Green", "away": "Anba Abraam, Brighton", "score": "2-2", "goals": [["Brighton", "Ham", 1], ["Brighton", "Demas Ramsis", 1], ["Golders Green", null, 2]] },
+        { "ref": "COSTA26-L05", "time": "13:00", "home": "Anba Abraam, Brighton", "away": "Hove", "score": "16-0", "goals": [["Brighton", "Alessio", 1], ["Brighton", "Demas Ramsis", 6], ["Brighton", "Stavros", 9]] },
+        { "ref": "COSTA26-L06", "time": "13:00", "home": "Pope Kyrillos, Hounslow", "away": "St Demiana & Pope Kyrillos VI, Worthing", "score": "1-3", "goals": [["Worthing", "Giorgio", 1], ["Worthing", "Sam Botrous", 1], ["Worthing", "Oukeen", 1], ["Hounslow", "Nathaniel Genene", 1, "assist: George Coutlakis"]] },
+        { "ref": "COSTA26-L07", "time": "13:30", "home": "St Shenouda, Croydon", "away": "Archangel Michael, Golders Green", "score": "2-1", "goals": [["Golders Green", null, 1], ["Croydon", "Amir Selim", 1], ["Croydon", "Nico", 1]] },
+        { "ref": "COSTA26-L08", "time": "13:30", "home": "Kidane Mihret, Willesden", "away": "Hove", "score": "9-2", "goals": [["Kidane Mihret", "Alem Mulugeta", 2], ["Kidane Mihret", "Lewi Iseias Aron", 1], ["Kidane Mihret", "Meron Abraham", 1], ["Kidane Mihret", "Nathaniel Ghebru", 1], ["Kidane Mihret", "Shiraq Seyoum", 3], ["Kidane Mihret", "Victor Ewa", 1], ["Hove", "Bishoy Habib", 1], ["Hove", "Emad Faltaous", 1]] },
+        { "ref": "COSTA26-L09", "time": "14:00", "home": "St Demiana & Pope Kyrillos VI, Worthing", "away": "Kidane Mihret, Willesden", "score": "1-1", "goals": [["Worthing", "Peter", 1], ["Kidane Mihret", "Meron Abraham", 1]] },
+        { "ref": "COSTA26-L10", "time": "14:00", "home": "Anba Abraam, Brighton", "away": "Pope Kyrillos, Hounslow", "score": "5-1", "goals": [["Hounslow", "Adrian Bogdahdy", 1], ["Brighton", "Stavros", 2], ["Brighton", "Demas Ramsis", 3]] },
+        { "ref": "COSTA26-L11", "time": "14:30", "home": "Hove", "away": "St Shenouda, Croydon", "score": "0-6", "goals": [["Croydon", "Michael Dryas", 1], ["Croydon", "Andreas Theophilou", 1], ["Croydon", "Efe Opone", 2], ["Croydon", "Meena Tadross", 2]] },
+        { "ref": "COSTA26-L12", "time": "14:30", "home": "Archangel Michael, Golders Green", "away": "St Demiana & Pope Kyrillos VI, Worthing", "score": "1-1", "goals": [["Golders Green", null, 1], ["Worthing", "Giorgio", 1]] },
+        { "ref": "COSTA26-L13", "time": "15:00", "home": "Archangel Michael, Golders Green", "away": "Pope Kyrillos, Hounslow", "score": "4-2", "goals": [["Hounslow", "Amanuel Taragekn", 1], ["Hounslow", "George Coutlakis", 1], ["Golders Green", null, 4]] },
+        { "ref": "COSTA26-L14", "time": "15:00", "home": "Anba Abraam, Brighton", "away": "Kidane Mihret, Willesden", "score": "5-2", "goals": [["Brighton", "Abanoub F", 2], ["Brighton", "Demas Ramsis", 2], ["Brighton", "Giovanni", 1], ["Kidane Mihret", "Meron Abraham", 1], ["Kidane Mihret", "Victor Ewa", 1]] },
+        { "ref": "COSTA26-L15", "time": "15:30", "home": "St Shenouda, Croydon", "away": "Anba Abraam, Brighton", "score": "3-5", "goals": [["Croydon", "John Halaka", 1], ["Croydon", "Anthony Daniel", 2], ["Brighton", "Demas Ramsis", 2], ["Brighton", "Abanoub F", 3]] },
+        { "ref": "COSTA26-L16", "time": "15:30", "home": "St Demiana & Pope Kyrillos VI, Worthing", "away": "Hove", "score": "10-2", "goals": [["Worthing", "Giorgio", 1], ["Worthing", "Leon", 1], ["Worthing", "Oukeen", 6], ["Worthing", "Sam Ramsis", 2], ["Hove", "John Saad", 1], ["Hove", null, 1]] },
+        { "ref": "COSTA26-L17", "time": "16:00", "home": "Pope Kyrillos, Hounslow", "away": "Kidane Mihret, Willesden", "score": "2-2", "goals": [["Hounslow", "George Coutlakis", 1], ["Hounslow", "Amanuel Taragekn", 1], ["Kidane Mihret", null, 2]] },
+        { "ref": "COSTA26-L18", "time": "16:30", "home": "St Shenouda, Croydon", "away": "Pope Kyrillos, Hounslow", "score": "3-3", "goals": [["Croydon", "Nico", 2], ["Croydon", "Efe Opone", 1], ["Hounslow", "Amanuel Taragekn", 2], ["Hounslow", "George Coutlakis", 1]] },
+        { "ref": "COSTA26-L19", "time": "16:30", "home": "Anba Abraam, Brighton", "away": "St Demiana & Pope Kyrillos VI, Worthing", "score": "1-3", "goals": [["Worthing", "Sam Botrous", 1], ["Worthing", "Oukeen", 2], ["Brighton", "Keyro", 1]] },
+        { "ref": "COSTA26-L20", "time": "17:00", "home": "Archangel Michael, Golders Green", "away": "Kidane Mihret, Willesden", "score": "3-0", "events_status": "score_only", "goals": [], "gap_note": "No goals are displayed. The line-up names Ebi, Jack Brennan and Mark Louis for Golders Green without any event against them, so no scorer is inferred; whether this was a forfeit is not stated (Q15)." },
+        { "ref": "COSTA26-L21", "time": null, "home": "Archangel Michael, Golders Green", "away": "Hove", "score": "10-1", "goals": [["Hove", "Anglo Abdelmalik", 1], ["Golders Green", null, 10]], "gap_note": "Golders Green's ten goals are not displayed; the kick-off time is not shown." },
+        { "ref": "COSTA26-SF1", "stage": "semi_final", "winner": "Anba Abraam, Brighton", "loser": "St Shenouda, Croydon", "score": null, "gap_note": "1st v 4th. The score is not recorded; Brighton reached the final." },
+        { "ref": "COSTA26-SF2", "stage": "semi_final", "winner": "Archangel Michael, Golders Green", "loser": "St Demiana & Pope Kyrillos VI, Worthing", "score": null, "gap_note": "2nd v 3rd. The score is not recorded; Golders Green reached the final." },
+        { "ref": "COSTA26-FINAL", "stage": "final", "home": "Anba Abraam, Brighton", "away": "Archangel Michael, Golders Green", "score": "3-2", "events_status": "score_only", "source": "Adam, organiser-supplied", "gap_note": "Scorers not recorded. Sides follow the bracket, Semi-final 1's winner first." }
+      ],
+      "goalscorers_note": "Derived from the match events. 21 goals have no scorer displayed, 18 of them Golders Green's. No awards are recorded; Demas Ramsis leads the board on 14.",
+      "known_gaps": [
+        "The semi-final scores are not recorded, only who went through.",
+        "The final's scorers are not recorded.",
+        "Golders Green have no scorer displayed for any goal, and their 3-0 against Kidane Mihret displays no goals at all.",
+        "Three more goals have no scorer displayed: one Hove, two Kidane Mihret.",
+        "The knockout dates, the venue and all minutes are not displayed, nor the kick-off time of Golders Green 10-1 Hove.",
+        "The source table shows P, W, D, L and Pts only; GF, GA and GD are computed from the fixtures.",
+        "Two assists are displayed and no others. No cards, players of the match or awards are recorded."
       ]
     },
     {
@@ -7540,6 +7621,10 @@
       {
         "id": "Q12",
         "question": "Birmingham: one Coptic church or two? The registry holds St Mary & Archangel Michael, Birmingham (from the CONAFA 2026 data, alias 'Birmingham'). The CONAFA 2015 report and the COFTA 2017 joint entrant both name Birmingham's club as St Mary & St Mark. Both rows now exist and NEITHER has been merged into the other. If Birmingham has two churches, this is correct as it stands. If one of the two names is wrong, say which - it cannot be inferred from the sources."
+      },
+      {
+        "id": "Q15",
+        "question": "COSTA 2026: Golders Green 3-0 Kidane Mihret (17:00) displays no goals at all, only a line-up naming Ebi, Jack Brennan and Mark Louis with no event against any of them. Was it a forfeit? If it was played, who scored? Stored score-only, nobody credited."
       }
     ],
     "resolved": [
@@ -7637,7 +7722,8 @@
         "variants": [
           "Abanoub Fakhoury",
           "Abanob Fakhory",
-          "Abanob Fakhoury"
+          "Abanob Fakhoury",
+          "Abanoub F"
         ],
         "confidence": "high",
         "rationale": "Same Brighton forward; spelling settles from COFTA 2024/25 form to CONAFA/Ark Cup form. COFTA 2026 prints a third blend of the two, 'Abanob Fakhoury'.",
@@ -7684,10 +7770,11 @@
         "canonical": "Stavros Akriviadis",
         "variants": [
           "Stavros Akriviadis",
-          "Stavros Arkiviadis"
+          "Stavros Arkiviadis",
+          "Stavros"
         ],
         "confidence": "high",
-        "rationale": "Both spellings appear inside CONAFA 2026 alone.",
+        "rationale": "Both spellings appear inside CONAFA 2026 alone. COSTA 2026's 'Stavros' (Brighton, 11 goals) is him, organiser-confirmed 1 December 2026.",
         "appearances": {
           "COFTA 2025": [
             "(unattributed)"
@@ -7815,7 +7902,7 @@
           "Petr Barkoci"
         ],
         "confidence": "medium",
-        "rationale": "Brighton. 'Peter' is common enough that this is the weakest of the first-name expansions. COFTA 2026's 'Petr Barkoci' is the Czech/Slovak spelling of the same name with the identical surname at the same club.",
+        "rationale": "Brighton. 'Peter' is common enough that this is the weakest of the first-name expansions. COFTA 2026's 'Petr Barkoci' is the Czech/Slovak spelling of the same name with the identical surname at the same club. COSTA 2026's 'Peter', scoring for WORTHING, is also him, organiser-confirmed 1 December 2026 ('they are the same') - several Brighton players turned out for Worthing that day.",
         "appearances": {
           "COFTA 2025": [
             "Anba Abraam, Brighton"
@@ -7825,6 +7912,9 @@
           ],
           "COFTA 2026": [
             "Anba Abraam, Brighton"
+          ],
+          "COSTA 2026": [
+            "St Demiana & Pope Kyrillos VI, Worthing"
           ]
         }
       },
@@ -7832,7 +7922,8 @@
         "canonical": "Natinael Genene",
         "variants": [
           "Natinael Genene",
-          "Natina'el Genene"
+          "Natina'el Genene",
+          "Nathaniel Genene"
         ],
         "confidence": "high",
         "rationale": "Pope Kyrillos. COFTA 2026 prints the name with an apostrophe; same name, same surname, same club.",
@@ -7863,13 +7954,49 @@
         }
       },
       {
+        "canonical": "Giorgio Shokralla",
+        "variants": ["Giorgio Shokralla", "Giorgio"],
+        "confidence": "confirmed",
+        "rationale": "Organiser-confirmed 1 December 2026: COSTA 2026's 'Giorgio' (Worthing) is the Brighton player from CONAFA 2026.",
+        "appearances": { "CONAFA 2026": ["Brighton"], "COSTA 2026": ["St Demiana & Pope Kyrillos VI, Worthing"] }
+      },
+      {
+        "canonical": "Leon Lawandi",
+        "variants": ["Leon Lawandi", "Leon"],
+        "confidence": "confirmed",
+        "rationale": "Organiser-confirmed 1 December 2026: COSTA 2026's 'Leon' (Worthing) is the Brighton player from COFTA 2024 and the Ark Cup.",
+        "appearances": { "COFTA 2024": ["Anba Abraam, Brighton"], "The Ark Cup 2026": ["Brighton"], "COSTA 2026": ["St Demiana & Pope Kyrillos VI, Worthing"] }
+      },
+      {
+        "canonical": "Amanuel Tarkegn",
+        "variants": ["Amanuel Tarkegn", "Amanuel Taragekn"],
+        "confidence": "confirmed",
+        "rationale": "Organiser-confirmed 1 December 2026. Hounslow in both the Ark Cup and COSTA 2026.",
+        "appearances": { "The Ark Cup 2026": ["SMPK"], "COSTA 2026": ["Pope Kyrillos, Hounslow"] }
+      },
+      {
+        "canonical": "Adrian Boghdady",
+        "variants": ["Adrian Boghdady", "Adrian Bogdahdy"],
+        "confidence": "high",
+        "rationale": "Hounslow. A transposed spelling of the same name at the same club.",
+        "appearances": { "CONAFA 2026": ["Hounslow"], "COSTA 2026": ["Pope Kyrillos, Hounslow"] }
+      },
+      {
+        "canonical": "Alessio Saleh",
+        "variants": ["Alessio Saleh", "Alessio"],
+        "confidence": "high",
+        "rationale": "Brighton. First name only, the Stefano/Sebastian pattern; Alessio is the only one at the club.",
+        "appearances": { "The Ark Cup 2026": ["Brighton"], "COFTA 2026": ["Anba Abraam, Brighton"], "COSTA 2026": ["Anba Abraam, Brighton"] }
+      },
+      {
         "canonical": "Oukeen Asad",
         "variants": [
           "Asad Oukeen",
-          "Oukeen Asad"
+          "Oukeen Asad",
+          "Oukeen"
         ],
         "confidence": "high",
-        "rationale": "Brighton. Name order reversed between COFTA 2024 and the Ark Cup.",
+        "rationale": "Brighton. Name order reversed between COFTA 2024 and the Ark Cup. COSTA 2026's 'Oukeen' (Worthing, 9 goals) is him, organiser-confirmed 1 December 2026.",
         "appearances": {
           "COFTA 2024": [
             "Anba Abraam, Brighton"

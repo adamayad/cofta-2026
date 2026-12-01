@@ -5,10 +5,10 @@
  * from timestamps, so it ticks smoothly at 60fps between polls and never
  * lags. Admins get the same views plus the write controls.
  */
-import { CREST } from './crests.js?b=cofta-v101';
-import * as api from './api.js?b=cofta-v101';
-import * as M from './model.js?b=cofta-v101';
-import { WriteQueue } from './queue.js?b=cofta-v101';
+import { CREST } from './crests.js?b=cofta-v102';
+import * as api from './api.js?b=cofta-v102';
+import * as M from './model.js?b=cofta-v102';
+import { WriteQueue } from './queue.js?b=cofta-v102';
 
 /** This build, read off our own module URL so it can never disagree with it. */
 const BUILD = new URL(import.meta.url).searchParams.get('b') ?? 'dev';
@@ -2236,6 +2236,12 @@ function archTable(d, g) {
   // compiler from the fixture list, so they are shown in a muted column and
   // labelled, never passed off as source data.
   const derived = rows.some(r => r.gf == null && r.gf_derived != null);
+  // COSTA 2026's source table showed P, W, D, L and Pts, and not even GD. Its
+  // GD is then computed from the derived GF/GA and muted with them, and the
+  // note below drops its claim of reconciling to a published GD there never was.
+  const gdDerived = derived && rows.some(r => r.gd == null);
+  const gdOf = (r) => r.gd ?? (gdDerived && r.gf_derived != null && r.ga_derived != null
+    ? r.gf_derived - r.ga_derived : null);
   // Ten columns do not fit a 320px phone. Without the scroller the table is
   // clipped rather than scrollable, so Pts — the column the reader came for —
   // is simply unreachable on the smallest screens. The wrapper scrolls the
@@ -2244,7 +2250,7 @@ function archTable(d, g) {
     <div class="tscroll"><table class="tbl arch"><thead><tr>
       <th class="pos"></th><th class="tm">Club</th><th>P</th><th>W</th><th>D</th><th>L</th>
       <th class="${derived ? 'drv' : ''}">GF</th><th class="${derived ? 'drv' : ''}">GA</th>
-      <th>GD</th><th class="pts">Pts</th></tr></thead><tbody>
+      <th class="${gdDerived ? 'drv' : ''}">GD</th><th class="pts">Pts</th></tr></thead><tbody>
     ${rows.map(r => {
       const t = archTeam(r.team_id);
       return `<tr>
@@ -2255,10 +2261,12 @@ function archTable(d, g) {
         <td>${r.d ?? '–'}</td><td>${r.l ?? '–'}</td>
         <td class="${derived ? 'drv' : ''}">${r.gf ?? r.gf_derived ?? '–'}</td>
         <td class="${derived ? 'drv' : ''}">${r.ga ?? r.ga_derived ?? '–'}</td>
-        <td>${r.gd ?? '–'}</td><td class="pts">${r.pts ?? '–'}</td></tr>`;
+        <td class="${gdDerived ? 'drv' : ''}">${gdOf(r) ?? '–'}</td><td class="pts">${r.pts ?? '–'}</td></tr>`;
     }).join('')}
     </tbody></table></div>
-    ${derived ? `<p class="note">GF and GA were not displayed in the source table;
+    ${gdDerived ? `<p class="note">GF, GA and GD were not displayed in the source table;
+      they are computed from the fixture list.</p>`
+      : derived ? `<p class="note">GF and GA were not displayed in the source table;
       these are computed from the fixture list and reconcile exactly to the published GD.</p>` : ''}
     ${rows.some(r => r.note) ? rows.filter(r => r.note).map(r =>
       `<p class="note">* ${archTeamName(r.team_id)}: ${esc(r.note)}</p>`).join('') : ''}`;
